@@ -1,0 +1,34 @@
+# Secrets — NEVER commit these
+config.env
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Output files (generated, not source code)
+outputs/*.xlsx
+outputs/*.csv
+outputs/*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
